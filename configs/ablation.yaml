@@ -1,0 +1,13 @@
+seed: 11
+max_expansions: 800
+graph:
+  num_nodes: 30
+  average_degree: 4
+  score_density: 0.35
+  seed: 11
+queries:
+  number_of_queries: 3
+  fastest_path_buckets: [[0, 5000]]
+  departure_interval_length: 60
+  overhead_percentage: 1.0
+  runtime_cap_seconds: 3

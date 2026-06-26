@@ -1,0 +1,16 @@
+seed: 42
+max_expansions: 300
+graph:
+  num_nodes: 8
+  average_degree: 3
+  score_density: 0.5
+  seed: 42
+query:
+  source_id: 0
+  destination_id: 5
+  t_dep_start: 420
+  t_dep_end: 480
+  fastest_path_travel_time: 50
+  overhead: 1000
+  runtime_cap_seconds: 3
+  query_id: toy_0_to_5

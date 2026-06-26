@@ -1,0 +1,12 @@
+seed: 42
+max_expansions: 5000
+data:
+  raw_dir: data/raw
+  max_edges: null
+queries:
+  number_of_queries: 100
+  fastest_path_buckets: [[0, 10], [10, 20], [20, 30], [30, 40], [40, 50], [50, 60]]
+  departure_interval_length: 60
+  overhead_percentage: 0.25
+  runtime_cap_seconds: 10
+notes: "The bundled NY dataset is large; use DatasetLoader(max_edges=...) for smoke tests."

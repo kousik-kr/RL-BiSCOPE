@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ril-biscope"
+version = "0.1.0"
+description = "RL-guided BiSCOPE for interval time-dependent constrained path optimization"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "RIL-BiSCOPE Project"}]
+keywords = ["time-dependent-routing", "constrained-shortest-path", "reinforcement-learning", "biscope"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov>=4"]
+plots = ["matplotlib>=3.7"]
+data = ["pandas>=2"]
+yaml = ["PyYAML>=6"]
+torch = ["torch>=2"]
+
+[project.scripts]
+generate_synthetic_graph = "ril_biscope.cli.generate_synthetic_graph:main"
+generate_queries = "ril_biscope.cli.generate_queries:main"
+run_biscope = "ril_biscope.cli.run_biscope:main"
+run_ril_biscope = "ril_biscope.cli.run_ril_biscope:main"
+train_imitation = "ril_biscope.cli.train_imitation:main"
+train_rl = "ril_biscope.cli.train_rl:main"
+run_experiments = "ril_biscope.cli.run_experiments:main"
+run_ablations = "ril_biscope.cli.run_ablations:main"
+report_metrics = "ril_biscope.cli.report_metrics:main"
+plot_results = "ril_biscope.cli.plot_results:main"
+
+[tool.setuptools.packages.find]
+include = ["ril_biscope*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
